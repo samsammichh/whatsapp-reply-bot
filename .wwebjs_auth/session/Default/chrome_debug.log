@@ -1,0 +1,201 @@
+[1219/185202.552:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/185203.068:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Feature xr-spatial-tracking's parameters are ignored.", source:  (0)
+[1219/185203.068:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'attribution-reporting'.", source:  (0)
+[1219/185203.068:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'compute-pressure'.", source:  (0)
+[1219/185203.075:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'interest-cohort'.", source:  (0)
+[1219/185203.076:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-issuance'.", source:  (0)
+[1219/185203.076:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'shared-storage'.", source:  (0)
+[1219/185203.076:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'.", source:  (0)
+[1219/185203.076:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-redemption'.", source:  (0)
+[1219/185203.076:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'unload'.", source:  (0)
+[1219/185203.076:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'window-management'.", source:  (0)
+[1219/185203.076:INFO:CONSOLE(0)] "Document-Policy HTTP header: Unrecognized document policy feature name include-js-call-stacks-in-crash-reports.", source: https://web.whatsapp.com/ (0)
+[1219/185313.006:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/185416.840:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/185416.840:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/185416.842:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/185416.842:ERROR:gpu_disk_cache.cc(673)] Gpu Cache Creation failed: -2
+[1219/185416.842:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/185416.843:ERROR:gpu_disk_cache.cc(673)] Gpu Cache Creation failed: -2
+[1219/185418.871:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/185418.871:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/185419.364:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/185419.364:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/185419.364:ERROR:gpu_disk_cache.cc(673)] Gpu Cache Creation failed: -2
+[1219/185419.365:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/185419.366:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/185419.366:ERROR:gpu_disk_cache.cc(673)] Gpu Cache Creation failed: -2
+[1219/185419.502:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Feature xr-spatial-tracking's parameters are ignored.", source:  (0)
+[1219/185419.503:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'attribution-reporting'.", source:  (0)
+[1219/185419.503:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'compute-pressure'.", source:  (0)
+[1219/185419.503:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'interest-cohort'.", source:  (0)
+[1219/185419.503:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-issuance'.", source:  (0)
+[1219/185419.503:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'shared-storage'.", source:  (0)
+[1219/185419.503:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'.", source:  (0)
+[1219/185419.503:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-redemption'.", source:  (0)
+[1219/185419.503:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'unload'.", source:  (0)
+[1219/185419.504:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'window-management'.", source:  (0)
+[1219/185419.504:INFO:CONSOLE(0)] "Document-Policy HTTP header: Unrecognized document policy feature name include-js-call-stacks-in-crash-reports.", source: https://web.whatsapp.com/ (0)
+[1219/185419.849:ERROR:service_worker_storage.cc(1933)] Failed to delete the database: Database IO error
+[1219/185427.283:ERROR:quota_database.cc(929)] Could not open the quota database, resetting.
+[1219/185432.347:ERROR:quota_database.cc(929)] Could not open the quota database, resetting.
+[1219/185435.912:ERROR:quota_database.cc(931)] Failed to reset the quota database.
+[1219/185435.912:ERROR:quota_database.cc(931)] Failed to reset the quota database.
+[1219/185456.606:INFO:CONSOLE(77)] "ErrorUtils caught an error:
+
+window is not defined
+
+Subsequent non-fatal errors won't be logged; see https://fburl.com/debugjs. [object Object]", source: https://static.whatsapp.net/rsrc.php/v4/y6/r/LZq9CN4odww.js (77)
+[1219/185458.253:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/185547.003:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/185612.768:INFO:CONSOLE(77)] "ErrorUtils caught an error:
+
+page-load-validation-missing-wam-incomplete-ws-timing
+
+Subsequent non-fatal errors won't be logged; see https://fburl.com/debugjs. [object Object]", source: https://static.whatsapp.net/rsrc.php/v4/y6/r/LZq9CN4odww.js (77)
+[1219/185638.374:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/185638.375:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/185638.375:ERROR:gpu_disk_cache.cc(673)] Gpu Cache Creation failed: -2
+[1219/185638.375:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/185638.375:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/185638.375:ERROR:gpu_disk_cache.cc(673)] Gpu Cache Creation failed: -2
+[1219/185640.402:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/185640.402:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/185640.912:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/185640.912:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/185640.912:ERROR:gpu_disk_cache.cc(673)] Gpu Cache Creation failed: -2
+[1219/185640.912:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/185640.913:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/185640.913:ERROR:gpu_disk_cache.cc(673)] Gpu Cache Creation failed: -2
+[1219/185641.004:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Feature xr-spatial-tracking's parameters are ignored.", source:  (0)
+[1219/185641.004:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'attribution-reporting'.", source:  (0)
+[1219/185641.004:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'compute-pressure'.", source:  (0)
+[1219/185641.004:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'interest-cohort'.", source:  (0)
+[1219/185641.004:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-issuance'.", source:  (0)
+[1219/185641.004:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'shared-storage'.", source:  (0)
+[1219/185641.004:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'.", source:  (0)
+[1219/185641.004:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-redemption'.", source:  (0)
+[1219/185641.004:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'unload'.", source:  (0)
+[1219/185641.004:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'window-management'.", source:  (0)
+[1219/185641.004:INFO:CONSOLE(0)] "Document-Policy HTTP header: Unrecognized document policy feature name include-js-call-stacks-in-crash-reports.", source: https://web.whatsapp.com/ (0)
+[1219/185641.395:ERROR:service_worker_storage.cc(1933)] Failed to delete the database: Database IO error
+[1219/185648.542:ERROR:quota_database.cc(929)] Could not open the quota database, resetting.
+[1219/185653.505:ERROR:quota_database.cc(929)] Could not open the quota database, resetting.
+[1219/185656.447:ERROR:quota_database.cc(931)] Failed to reset the quota database.
+[1219/185656.447:ERROR:quota_database.cc(931)] Failed to reset the quota database.
+[1219/185705.574:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/185817.720:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/185834.204:INFO:CONSOLE(77)] "ErrorUtils caught an error:
+
+page-load-validation-missing-wam-incomplete-ws-timing
+
+Subsequent non-fatal errors won't be logged; see https://fburl.com/debugjs. [object Object]", source: https://static.whatsapp.net/rsrc.php/v4/y6/r/LZq9CN4odww.js (77)
+[1219/185910.071:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/185910.072:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/185910.072:ERROR:gpu_disk_cache.cc(673)] Gpu Cache Creation failed: -2
+[1219/185910.072:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/185910.073:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/185910.073:ERROR:gpu_disk_cache.cc(673)] Gpu Cache Creation failed: -2
+[1219/185912.085:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/185912.085:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/185912.704:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Feature xr-spatial-tracking's parameters are ignored.", source:  (0)
+[1219/185912.704:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'attribution-reporting'.", source:  (0)
+[1219/185912.704:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'compute-pressure'.", source:  (0)
+[1219/185912.704:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'interest-cohort'.", source:  (0)
+[1219/185912.704:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-issuance'.", source:  (0)
+[1219/185912.704:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'shared-storage'.", source:  (0)
+[1219/185912.704:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'.", source:  (0)
+[1219/185912.704:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-redemption'.", source:  (0)
+[1219/185912.704:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'unload'.", source:  (0)
+[1219/185912.704:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'window-management'.", source:  (0)
+[1219/185912.704:INFO:CONSOLE(0)] "Document-Policy HTTP header: Unrecognized document policy feature name include-js-call-stacks-in-crash-reports.", source: https://web.whatsapp.com/ (0)
+[1219/185913.082:ERROR:service_worker_storage.cc(1933)] Failed to delete the database: Database IO error
+[1219/185920.242:ERROR:quota_database.cc(929)] Could not open the quota database, resetting.
+[1219/185925.211:ERROR:quota_database.cc(929)] Could not open the quota database, resetting.
+[1219/185928.137:ERROR:quota_database.cc(931)] Failed to reset the quota database.
+[1219/185928.137:ERROR:quota_database.cc(931)] Failed to reset the quota database.
+[1219/190001.459:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/190001.459:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/190001.459:ERROR:gpu_disk_cache.cc(673)] Gpu Cache Creation failed: -2
+[1219/190001.467:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/190001.467:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/190001.467:ERROR:gpu_disk_cache.cc(673)] Gpu Cache Creation failed: -2
+[1219/190003.449:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/190003.449:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/190003.907:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/190003.909:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/190003.909:ERROR:gpu_disk_cache.cc(673)] Gpu Cache Creation failed: -2
+[1219/190003.915:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/190003.915:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/190003.915:ERROR:gpu_disk_cache.cc(673)] Gpu Cache Creation failed: -2
+[1219/190004.016:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Feature xr-spatial-tracking's parameters are ignored.", source:  (0)
+[1219/190004.017:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'attribution-reporting'.", source:  (0)
+[1219/190004.017:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'compute-pressure'.", source:  (0)
+[1219/190004.017:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'interest-cohort'.", source:  (0)
+[1219/190004.017:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-issuance'.", source:  (0)
+[1219/190004.017:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'shared-storage'.", source:  (0)
+[1219/190004.017:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'.", source:  (0)
+[1219/190004.017:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-redemption'.", source:  (0)
+[1219/190004.017:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'unload'.", source:  (0)
+[1219/190004.017:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'window-management'.", source:  (0)
+[1219/190004.018:INFO:CONSOLE(0)] "Document-Policy HTTP header: Unrecognized document policy feature name include-js-call-stacks-in-crash-reports.", source: https://web.whatsapp.com/ (0)
+[1219/190004.435:ERROR:service_worker_storage.cc(1933)] Failed to delete the database: Database IO error
+[1219/190011.696:ERROR:quota_database.cc(929)] Could not open the quota database, resetting.
+[1219/190016.670:ERROR:quota_database.cc(929)] Could not open the quota database, resetting.
+[1219/190019.656:ERROR:quota_database.cc(931)] Failed to reset the quota database.
+[1219/190019.657:ERROR:quota_database.cc(931)] Failed to reset the quota database.
+[1219/190134.651:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/190134.651:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/190134.651:ERROR:gpu_disk_cache.cc(673)] Gpu Cache Creation failed: -2
+[1219/190134.651:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/190134.651:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/190134.651:ERROR:gpu_disk_cache.cc(673)] Gpu Cache Creation failed: -2
+[1219/190136.687:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/190136.688:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/190137.151:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/190137.151:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/190137.151:ERROR:gpu_disk_cache.cc(673)] Gpu Cache Creation failed: -2
+[1219/190137.153:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[1219/190137.153:ERROR:disk_cache.cc(205)] Unable to create cache
+[1219/190137.153:ERROR:gpu_disk_cache.cc(673)] Gpu Cache Creation failed: -2
+[1219/190137.259:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Feature xr-spatial-tracking's parameters are ignored.", source:  (0)
+[1219/190137.259:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'attribution-reporting'.", source:  (0)
+[1219/190137.259:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'compute-pressure'.", source:  (0)
+[1219/190137.260:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'interest-cohort'.", source:  (0)
+[1219/190137.260:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-issuance'.", source:  (0)
+[1219/190137.260:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'shared-storage'.", source:  (0)
+[1219/190137.260:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'.", source:  (0)
+[1219/190137.260:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-redemption'.", source:  (0)
+[1219/190137.260:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'unload'.", source:  (0)
+[1219/190137.260:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'window-management'.", source:  (0)
+[1219/190137.261:INFO:CONSOLE(0)] "Document-Policy HTTP header: Unrecognized document policy feature name include-js-call-stacks-in-crash-reports.", source: https://web.whatsapp.com/ (0)
+[1219/190137.677:ERROR:service_worker_storage.cc(1933)] Failed to delete the database: Database IO error
+[1219/190144.836:ERROR:quota_database.cc(929)] Could not open the quota database, resetting.
+[1219/190149.339:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/190149.809:ERROR:quota_database.cc(929)] Could not open the quota database, resetting.
+[1219/190152.764:ERROR:quota_database.cc(931)] Failed to reset the quota database.
+[1219/190152.764:ERROR:quota_database.cc(931)] Failed to reset the quota database.
+[1219/190157.389:INFO:CONSOLE(77)] "ErrorUtils caught an error:
+
+page-load-validation-missing-wam-incomplete-ws-timing
+
+Subsequent non-fatal errors won't be logged; see https://fburl.com/debugjs. [object Object]", source: https://static.whatsapp.net/rsrc.php/v4/y6/r/LZq9CN4odww.js (77)
+[1219/190330.601:INFO:CONSOLE(77)] "ErrorUtils caught an error:
+
+page-load-validation-missing-wam-incomplete-ws-timing
+
+Subsequent non-fatal errors won't be logged; see https://fburl.com/debugjs. [object Object]", source: https://static.whatsapp.net/rsrc.php/v4/y6/r/LZq9CN4odww.js (77)
+[1219/190521.344:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/190853.182:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/191224.438:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/191556.657:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/191928.486:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/192300.689:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/192423.515:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/192633.133:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/193204.115:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/193535.936:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/193907.370:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/194239.048:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/194610.762:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
+[1219/194942.332:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yY/r/EAscxWwooJ5.js (113)
